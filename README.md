@@ -1,4 +1,6 @@
-# Vanta Macros
+# Levanty Macros
+
+Called Vanta Macros until version 1.6.0. The download keeps its old file name.
 
 Change what your mouse and keyboard buttons do, and run macros. Windows 10 and 11, 64-bit. English and Arabic.
 
